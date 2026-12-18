@@ -8,10 +8,6 @@
   <a href="https://ubajaj1.github.io/Work_Portfolio/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/utkarsh-bajaj/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/theyoungaidult"><strong>X (@theyoungaidult)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:utkarshbajaj2401@gmail.com"><strong>Email</strong></a>
 </p>
 
 ### Selected Work & Research
